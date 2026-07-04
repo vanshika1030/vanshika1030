@@ -133,15 +133,6 @@ const vanshika = {
 
 <div align="center">
 
-<p>
-  <a href="mailto:vanshika1030@gmail.com">
-    <img src="https://img.shields.io/badge/Let's%20Connect-ff4ecd?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/your-linkedin/">
-    <img src="https://img.shields.io/badge/LinkedIn-00f5ff?style=for-the-badge&logo=linkedin&logoColor=0D1117" />
-  </a>
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00cc,50:302b63,100:00f5ff&height=130&section=footer" />
 
 </div>
