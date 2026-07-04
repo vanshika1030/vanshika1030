@@ -127,10 +127,6 @@ const vanshika = {
 ✦ Staying disciplined even when motivation disappears
 ```
 
----
-
-## 🌙 Connect With Me
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff00cc,50:302b63,100:00f5ff&height=130&section=footer" />
