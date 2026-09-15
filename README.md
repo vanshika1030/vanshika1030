@@ -90,13 +90,9 @@ const vanshika = {
 </div>
 
 ---
-
 ## 🌌 Contribution Galaxy
-
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vanshika1030&bg_color=0D1117&color=ff4ecd&line=00f5ff&point=ffffff&area=true&hide_border=true" />
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vanshika1030&bg_color=0D1117&color=ff4ecd&line=00f5ff&point=ffffff&area=true&hide_border=true" />
 </div>
 
 ---
