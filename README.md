@@ -72,22 +72,6 @@ const vanshika = {
 
 </div>
 
----
-
-## 🏆 Achievements Constellation
-
-<div align="center">
-
-| 🌟 Achievement | 🚀 Highlight |
-|---|---|
-| Google Big Code 2026 | Top 1500 Candidate |
-| Internal University Hackathon | 1st Place |
-| Hack & Viz 2.0 | Top 9 / 150 Teams |
-| National Hackathon | Top 15 / 170 Teams |
-| Basketball | National-Level Player & Captain |
-| DSA | 400+ Problems Solved |
-
-</div>
 
 ---
 
