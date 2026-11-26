@@ -1,4 +1,34 @@
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:11111B,100:29253B&height=180&section=header&text=Vanshika%20Pal&fontSize=52&fontColor=D8D5E8&fontAlignY=48&desc=Software%20Developer%20%7C%20Building%20and%20Learning&descSize=16&descAlignY=72" width="100%" />
+
+<br/>
+
+<a href="mailto:vanshikaaa30@gmail.com">
+<img src="https://img.shields.io/badge/Email-171722?style=flat-square&logo=gmail&logoColor=D8D5E8" />
+</a>
+
+</div>
+
+---
+
+### About
+
+Computer Science student interested in software development, problem-solving, and building things that are actually useful.
+
+Currently exploring full-stack development, backend systems, AI, and open source.
+
+---
+
+### Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,js,python,c,react,nextjs,nodejs,express,mongodb,mysql,postgres,git,github,docker,aws&theme=dark" />
+
+</div>
+
 ---
 
 ### Contributions
