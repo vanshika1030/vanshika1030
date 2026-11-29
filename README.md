@@ -25,7 +25,7 @@ Currently exploring full-stack development, backend systems, AI, and open source
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,python,c,react,nextjs,nodejs,express,mongodb,mysql,postgres,git,github,docker,aws&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,js,python,c,react,nextjs,nodejs,express,php,mongodb,mysql,postgres,git,github,html,css,tailwind,docker,aws&theme=dark" />
 
 </div>
 
